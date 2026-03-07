@@ -9,10 +9,11 @@ Trait Model
     use Database;
 
     
-    protected $limit = 10;
-    protected $offset = 0;
-    protected $order_type = 'desc';
+    protected $limit        = 10;
+    protected $offset       = 0;
+    protected $order_type   = 'desc';
     protected $order_column = 'id';
+    public $errors       = [];
    
     public function findAll()
     {
@@ -40,7 +41,7 @@ Trait Model
         return $this->query($query, $data);
     }
 
-    public function first($data, $data_not)
+    public function first($data, $data_not = [])
     {
         $keys = array_keys($data);
         $keys_not = array_keys($data_not);

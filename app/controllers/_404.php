@@ -1,10 +1,12 @@
 <?php 
 
-    class _404 extends Controller
+    class _404 
     {
+        use Controller;
+
         public function index($a = '')
         {
-            echo "_404 page not found controller";
+            $this->view(404);
         }
     }
 
