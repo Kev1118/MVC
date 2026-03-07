@@ -1,12 +1,17 @@
 <?php 
-
-    class Home extends Controller
+    /**
+     * Home class
+     */ 
+    class Home
     {
-        public function index($a = '')
+        use Controller;
+        
+        public function index()
         {
-            echo "This is home controller";
 
+      
             $this->view('home');
         }
+      
     }
 
